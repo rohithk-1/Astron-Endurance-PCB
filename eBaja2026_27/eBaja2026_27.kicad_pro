@@ -516,7 +516,9 @@
   },
   "libraries": {
     "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
+    "pinned_symbol_libs": [
+      "eBaja_Custom"
+    ]
   },
   "meta": {
     "filename": "eBaja2026_27.kicad_pro",
