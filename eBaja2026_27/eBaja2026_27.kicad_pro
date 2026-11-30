@@ -515,7 +515,9 @@
     "same_net_pad_clearance": 0.25
   },
   "libraries": {
-    "pinned_footprint_libs": [],
+    "pinned_footprint_libs": [
+      "footprints"
+    ],
     "pinned_symbol_libs": [
       "eBaja_Custom"
     ]
