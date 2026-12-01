@@ -2530,7 +2530,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:LoRa(E51-TTL-50-C97355)"
+		(property "Footprint" "footprints:E32-433T30D-V"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2617,16 +2617,6 @@
 				)
 				(fill
 					(type none)
-				)
-			)
-			(text "E32-915T30D"
-				(at -4.9276 -4.6863 0)
-				(effects
-					(font
-						(face "KiCad Font")
-						(size 2.1717 2.1717)
-					)
-					(justify left top)
 				)
 			)
 			(pin unspecified line
@@ -2807,6 +2797,18 @@
 							(size 1.27 1.27)
 						)
 					)
+				)
+			)
+		)
+		(symbol "LoRa (E32-TTL-100 COPY)_1_1"
+			(text "E32-433T30D-V8"
+				(at -10.414 -6.096 0)
+				(effects
+					(font
+						(face "KiCad Font")
+						(size 2.1717 2.1717)
+					)
+					(justify left top)
 				)
 			)
 		)

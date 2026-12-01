@@ -2619,16 +2619,6 @@
 					(type none)
 				)
 			)
-			(text "E32-915T30D"
-				(at -4.9276 -4.6863 0)
-				(effects
-					(font
-						(face "KiCad Font")
-						(size 2.1717 2.1717)
-					)
-					(justify left top)
-				)
-			)
 			(pin unspecified line
 				(at -25.4 7.62 0)
 				(length 5.08)
@@ -2807,6 +2797,18 @@
 							(size 1.27 1.27)
 						)
 					)
+				)
+			)
+		)
+		(symbol "LoRa (E32-TTL-100 COPY)_1_1"
+			(text "E32-433T30D-V8"
+				(at -10.414 -6.096 0)
+				(effects
+					(font
+						(face "KiCad Font")
+						(size 2.1717 2.1717)
+					)
+					(justify left top)
 				)
 			)
 		)
